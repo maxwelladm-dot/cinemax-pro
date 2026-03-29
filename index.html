@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMax Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <h1 id="logo" style="cursor: pointer;">CineMax <span class="pro-badge">PRO</span></h1>
+            
+            <form id="form" class="search-container">
+                <input type="text" id="search" class="search-input" placeholder="Pesquisar filme..." autocomplete="off">
+                <button type="submit" class="search-button">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+
+        <div class="filter-bar">
+            <button id="filter-pop" class="filter-btn active">Populares</button>
+            <button id="filter-top" class="filter-btn"><i class="fas fa-star" style="color: #ffca28;"></i> Melhores Avaliados</button>
+            <button id="filter-now" class="filter-btn">Em Cartaz</button>
+        </div>
+    </header>
+
+    <main id="movie-grid" class="container"></main>
+
+    <div class="pagination-container">
+        <button id="load-more" class="load-more-btn">Carregar Mais Filmes</button>
+    </div>
+
+    <div id="trayler-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="trailer-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
